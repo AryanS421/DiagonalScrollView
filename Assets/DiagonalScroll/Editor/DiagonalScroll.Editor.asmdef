@@ -1,0 +1,1 @@
+{ "name": "DiagonalScroll.Editor", "references": ["DiagonalScroll", "UnityEngine.UI"], "includePlatforms": ["Editor"] }

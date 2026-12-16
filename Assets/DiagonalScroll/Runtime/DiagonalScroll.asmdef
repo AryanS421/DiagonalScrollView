@@ -1,0 +1,1 @@
+{ "name": "DiagonalScroll", "references": ["UnityEngine.UI", "Unity.InputSystem"], "autoReferenced": true }
